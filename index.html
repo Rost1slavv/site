@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сайт-презентація виробничої практики</title>
+    <meta name="description" content="Сайт-презентація підсумків проходження виробничої практики на базі EPAM: Front-End та Automated Testing in JavaScript." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="top"></div>
+
+    <header class="topbar">
+        <a class="brand" href="#top" aria-label="На початок сторінки">
+            <span class="brand__mark">FE</span>
+            <span class="brand__text">Практика EPAM</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+        <nav class="navigation" aria-label="Навігація сайтом">
+            <a href="#about">Про практику</a>
+            <a href="#tasks">Завдання</a>
+            <a href="#learned">Що вивчив</a>
+            <a href="#examples">Приклади</a>
+            <a href="#screenshots">Фотоархів</a>
+            <a href="#production">Дослідження</a>
+            <a href="#summary-table">Таблиця</a>
+            <a href="#author">Автор</a>
+            <a href="#conclusion">Висновки</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" aria-labelledby="hero-title">
+            <div class="hero__content">
+                <p class="eyebrow">Виробнича практика · EPAM · 2026</p>
+                <h1 id="hero-title">Сайт-презентація підсумків проходження виробничої практики</h1>
+                <p class="hero__lead">
+                    Практика була присвячена розвитку практичних навичок front-end розробки та систематизації підходів до автоматизованої перевірки JavaScript-коду. Основою стали два напрями: <strong>Fundamentals to Front-End Program</strong> та <strong>Fundamentals Automated testing in JavaScript Program</strong>.
+                </p>
+                <div class="hero__meta" aria-label="Основна інформація">
+                    <article>
+                        <span>Студент</span>
+                        <strong>Бащук Ростислав Юрійович</strong>
+                    </article>
+                    <article>
+                        <span>База практики</span>
+                        <strong>EPAM</strong>
+                    </article>
+                    <article>
+                        <span>Термін</span>
+                        <strong>16.03.2026 – 24.04.2026</strong>
+                    </article>
+                </div>
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#tasks">Переглянути виконані завдання</a>
+                    <a class="button button--secondary" href="#screenshots">Відкрити фотоархів</a>
+                </div>
+            </div>
+            <aside class="hero__panel" aria-label="Коротко про зміст практики">
+                <div class="panel-card panel-card--accent">
+                    <span class="panel-card__number">2</span>
+                    <p>навчальні напрями: Front-End та Automated Testing in JavaScript</p>
+                </div>
+                <div class="panel-card">
+                    <span class="panel-card__number">10+</span>
+                    <p>модулів і практичних тем: Flexbox, Grid, DOM, OOP, Unit Testing</p>
+                </div>
+                <div class="panel-card">
+                    <span class="panel-card__number">40</span>
+                    <p>днів роботи з матеріалами, GitLab-репозиторіями та автоперевірками</p>
+                </div>
+            </aside>
+        </section>
+
+        <section class="section section--light" id="about" aria-labelledby="about-title">
+            <div class="section-heading">
+                <p class="eyebrow">01 · Контекст</p>
+                <h2 id="about-title">Про практику</h2>
+            </div>
+
+            <div class="info-grid">
+                <article class="info-card">
+                    <span class="info-card__label">Термін проходження</span>
+                    <strong>16 березня 2026 – 24 квітня 2026</strong>
+                    <p>Період охоплював вступну конференцію, опрацювання front-end модулів, повторення й поглиблення тем automated testing та оформлення підсумкової документації.</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-card__label">Виробнича база</span>
+                    <strong>EPAM</strong>
+                    <p>Платформа практики дала можливість працювати з навчальними репозиторіями, інструкціями, прикладами, автоперевірками та структурованими модулями.</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-card__label">Робоче місце</span>
+                    <strong>Дистанційний навчальний формат / локальне середовище розробника</strong>
+<p>Основні інструменти: VS Code, GitLab, браузер, DevTools, Node.js, npm, локальний запуск завдань і тестів.</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-card__label">Керівник від бази</span>
+                    <strong>Беца Л.В</strong>
+<p>Ім’я взято з календарного графіка практики. Перед захистом варто звірити його з підписаними документами.</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-card__label">Формат роботи</span>
+                    <strong>Модулі → практичні завдання → локальна перевірка → аналіз результатів</strong>
+                    <p>Кожен блок мав чіткі вимоги: що саме реалізувати, у якому файлі працювати та як перевірити коректність рішення.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="timeline" aria-labelledby="timeline-title">
+            <div class="section-heading">
+                <p class="eyebrow">02 · Календар</p>
+                <h2 id="timeline-title">Етапи проходження практики</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline__item">
+                    <span>16.03 – 18.03</span>
+                    <h3>Старт практики та налаштування середовища</h3>
+                    <p>Ознайомлення з програмою практики, форматом EPAM, вибір напрямів, реєстрація в GitLab, підготовка робочого середовища.</p>
+                </article>
+                <article class="timeline__item">
+                    <span>19.03 – 22.03</span>
+                    <h3>CSS Flexbox та CSS Grid</h3>
+                    <p>Побудова макетів сторінок, вирівнювання елементів, створення гнучких секцій і сіток, робота з mock-up вимогами.</p>
+                </article>
+                <article class="timeline__item">
+                    <span>23.03 – 27.03</span>
+                    <h3>Responsive Design та Media Queries</h3>
+                    <p>Адаптація сторінок для різних ширин екрана, робота з breakpoint-ами, організація CSS та оптимізація зображень.</p>
+                </article>
+                <article class="timeline__item">
+                    <span>28.03 – 06.04</span>
+                    <h3>JavaScript Functions, Date, DOM, OOP Intro</h3>
+                    <p>Написання функцій, робота з датами, перевірка валідності даних, DOM-елементами, координатами, прокруткою та об’єктами.</p>
+                </article>
+                <article class="timeline__item">
+                    <span>07.04 – 18.04</span>
+                    <h3>Prototypes, Ajax, ES Next, Modules, Unit Testing</h3>
+                    <p>Поглиблення JavaScript: прототипи, модульна структура, класи, шаблони організації коду, інструменти та основи тестування.</p>
+                </article>
+                <article class="timeline__item">
+                    <span>19.04 – 24.04</span>
+                    <h3>Automated Testing in JavaScript та підсумки</h3>
+                    <p>JavaScript Essentials, intro in automated testing, unit testing frameworks, coding demos, self-check і підготовка до захисту.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="tasks" aria-labelledby="tasks-title">
+            <div class="section-heading section-heading--inverse">
+                <p class="eyebrow">03 · Практична робота</p>
+                <h2 id="tasks-title">Індивідуальні завдання</h2>
+            </div>
+
+            <div class="work-layout">
+                <article class="work-card work-card--large">
+                    <span class="tag">Fundamentals to Front-End Program</span>
+                    <h3>Front-End напрям</h3>
+                    <p>У цьому напрямі я працював з HTML, CSS і JavaScript. Основна увага була на верстці, адаптивності, роботі з DOM, функціях, об’єктах, класах, модулях та перевірці рішень тестами.</p>
+                    <ul class="check-list">
+                        <li>створення гнучких макетів через Flexbox;</li>
+                        <li>побудова сторінки за допомогою CSS Grid;</li>
+                        <li>адаптація інтерфейсу під різні екрани;</li>
+                        <li>написання функцій JavaScript для обробки даних;</li>
+                        <li>робота з DOM, координатами та станом сторінки;</li>
+                        <li>застосування класів, модулів і базових тестів.</li>
+                    </ul>
+                </article>
+                <article class="work-card">
+                    <span class="tag">Automated Testing in JavaScript</span>
+                    <h3>Основи автоматизованого тестування</h3>
+                    <p>Під час другого напряму я закріпив JavaScript через завдання з classes, OOP та asynchronous programming, а також упорядкував уже знайомі мені підходи до unit testing frameworks і перевірки коду.</p>
+                </article>
+                <article class="work-card">
+                    <span class="tag">Апробація</span>
+                    <h3>Перевірка результатів</h3>
+                    <p>Рішення перевірялися через локальний запуск сторінок, аналіз результатів у браузері, запуск тестів через npm та підготовку до AutoCode-перевірки.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--light" id="learned" aria-labelledby="learned-title">
+            <div class="section-heading">
+                <p class="eyebrow">04 · Рефлексія</p>
+                <h2 id="learned-title">Що я вивчив під час практики</h2>
+            </div>
+            <div class="learn-grid">
+                <article>
+                    <span>01</span>
+                    <h3>Flexbox і Grid</h3>
+                    <p>Я навчився будувати макети не через випадкові відступи, а через логіку контейнерів, напрямків, вирівнювання, перенесення елементів, grid-областей і колонок. Це допомогло краще розуміти, чому інтерфейс виглядає стабільно або, навпаки, “ламається”.</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>Адаптивна верстка</h3>
+                    <p>Я закріпив роботу з media queries, breakpoint-ами, desktop/mobile підходом та оптимізацією зображень. Зрозумів, що адаптивність — це не лише зміна ширини блоків, а продумана поведінка сторінки на різних пристроях.</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>JavaScript Functions і Date</h3>
+                    <p>Практика з функціями навчила мене чітко працювати з вхідними параметрами, повертати результат, обробляти крайні випадки й не підміняти return виведенням у консоль. У темі Date я краще зрозумів форматування, порівняння та перевірку дат.</p>
+                </article>
+                <article>
+                    <span>04</span>
+                    <h3>DOM і браузерна логіка</h3>
+                    <p>Я побачив, як JavaScript взаємодіє зі сторінкою: визначає видимість елементів, отримує розміри документа, створює нові елементи, працює з прокруткою і позиціонуванням. Це наблизило теорію до реальних інтерфейсів.</p>
+                </article>
+                <article>
+                    <span>05</span>
+                    <h3>Об’єкти, OOP, прототипи, класи</h3>
+                    <p>Я закріпив створення об’єктів, методів, класів, getter/setter-ів, приватних полів, а також зрозумів, як логіку можна організовувати у вигляді окремих сутностей: User, Task, модулі, константи та функції форматування.</p>
+                </article>
+                <article>
+                    <span>06</span>
+                    <h3>Unit testing та автоматизація перевірки</h3>
+                    <p>Я вже раніше пробував працювати з автотестами, тому під час практики для мене важливим було не просто «побачити» тести, а краще зрозуміти їх роль у перевірці вимог. Це допомогло уважніше читати умову завдання, писати передбачувані функції та думати про сценарії, які може перевіряти тестовий набір.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="examples" aria-labelledby="examples-title">
+            <div class="section-heading">
+                <p class="eyebrow">05 · Код і завдання</p>
+                <h2 id="examples-title">Приклади виконаних завдань</h2>
+            </div>
+
+            <div class="example-grid">
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">CSS Flexbox</span><span>01</span></div>
+                    <h3>Гнучке вирівнювання секцій</h3>
+                    <p>Потрібно було виправити помилки у flex-властивостях, налаштувати header/footer, зробити елементи секцій гнучкими та адаптивними.</p>
+                    <pre><code>nav ul {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.header_line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}</code></pre>
+                    <p class="result">Результат: сторінка отримала правильне вирівнювання меню, секцій і карток.</p>
+                </article>
+
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">CSS Grid</span><span>02</span></div>
+                    <h3>12-колонкова структура сторінки</h3>
+                    <p>У завданні потрібно було побудувати skeleton page, розподілити header, main, aside і footer через grid-template-areas.</p>
+                    <pre><code>body {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-areas:
+        "header header header header header header header header header header header header"
+        "main main main main main main main main main sidebar sidebar sidebar"
+        "footer footer footer footer footer footer footer footer footer footer footer footer";
+}</code></pre>
+                    <p class="result">Результат: макет став структурованим, а позиції блоків — контрольованими.</p>
+                </article>
+
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">Responsive Design</span><span>03</span></div>
+                    <h3>Desktop-версія сторінки</h3>
+                    <p>Завдання полягало у створенні desktop layout через media query та зміні поведінки header, main і карток.</p>
+                    <pre><code>@media screen and (min-width: 1024px) {
+    main {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .cards {
+        display: flex;
+        gap: 1rem;
+    }
+}</code></pre>
+                    <p class="result">Результат: сторінка стала зручною не лише на мобільному, а й на ноутбуці.</p>
+                </article>
+
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">JavaScript Functions</span><span>04</span></div>
+                    <h3>Функції для обробки даних</h3>
+                    <p>Я реалізовував функції для обчислень, роботи з масивами, перевірки рядків, підрахунку символів та простого шифрування.</p>
+                    <pre><code>function countLetters(str) {
+    if (!str) return {};
+    const counts = {};
+
+    for (let i = 0; i < str.length; i++) {
+        const char = str[i];
+        if (char !== ' ') {
+            counts[char] = (counts[char] || 0) + 1;
+        }
+    }
+
+    return counts;
+}</code></pre>
+                    <p class="result">Результат: я краще зрозумів return, параметри, цикли, об’єкти-лічильники та крайні випадки.</p>
+                </article>
+
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">Date Methods</span><span>05</span></div>
+                    <h3>Робота з датами</h3>
+                    <p>У модулі були функції для перевірки коректності дати, порівняння дат і форматування відстані до поточного часу.</p>
+                    <pre><code>export function isValidDate(date) {
+    return date instanceof Date && !Number.isNaN(date.getTime());
+}</code></pre>
+                    <p class="result">Результат: я зрозумів, що з датами потрібно працювати уважно: перевіряти тип, валідність і формат виводу.</p>
+                </article>
+
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">DOM</span><span>06</span></div>
+                    <h3>Координати та розміри елементів</h3>
+                    <p>Завдання стосувалися видимості елементів, прокрутки, створення toast-елемента та накладення cover-блоку на існуючий елемент.</p>
+                    <pre><code>export function isElementScrolled(element) {
+    if (!element) {
+        return { scrollTop: null, scrollLeft: null, isScrolled: null };
+    }
+
+    const scrollTop = element.scrollTop || 0;
+    const scrollLeft = element.scrollLeft || 0;
+
+    return {
+        scrollTop,
+        scrollLeft,
+        isScrolled: scrollTop > 0 || scrollLeft > 0,
+    };
+}</code></pre>
+                    <p class="result">Результат: я навчився дивитися на сторінку як на набір DOM-елементів зі станом, розмірами й координатами.</p>
+                </article>
+
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">Object Type / OOP</span><span>07</span></div>
+                    <h3>Об’єкти та методи</h3>
+                    <p>Я створював об’єкти користувача, формував повне ім’я, розширював об’єкт новими властивостями й працював із методами всередині об’єкта.</p>
+                    <pre><code>function createUser(firstName, lastName) {
+    return { firstName, lastName };
+}
+
+function getFullName(user) {
+    if (!user) return '';
+    return `${user.firstName} ${user.lastName}`;
+}</code></pre>
+                    <p class="result">Результат: стало зрозуміліше, як зберігати дані та поведінку в одному логічному об’єкті.</p>
+                </article>
+
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">Classes & Modules</span><span>08</span></div>
+                    <h3>Класи User і Task</h3>
+                    <p>У модулі JS Classes and Modules потрібно було створити класи, використати приватні поля, getter/setter-и, імпорт/експорт модулів.</p>
+                    <pre><code>export class Task {
+    #description = '';
+
+    constructor(name) {
+        this.name = name;
+    }
+
+    get description() {
+        return this.#description;
+    }
+}</code></pre>
+                    <p class="result">Результат: я побачив, як ділити код на окремі модулі й оформляти логіку у вигляді класів.</p>
+                </article>
+
+                <article class="example-card">
+                    <div class="example-card__top"><span class="tag">Async / Testing</span><span>09</span></div>
+                    <h3>Promises та async/await</h3>
+                    <p>У напрямі Automated Testing я виконував завдання з Promise, async/await і Promise.all, що важливо для майбутнього тестування асинхронного коду.</p>
+                    <pre><code>async function asyncPromiseAll() {
+    const result = await Promise.all([getDogs(), getCats(), getBirds()]);
+    return result.map((item) => item.toUpperCase());
+}</code></pre>
+                    <p class="result">Результат: я закріпив асинхронність у JavaScript і зрозумів, як тестувати результат промісів.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--light" id="screenshots" aria-labelledby="screenshots-title">
+            <div class="section-heading">
+                <p class="eyebrow">06 · Фотоархів</p>
+                <h2 id="screenshots-title">Фотоархів виконаних завдань з GitLab</h2>
+            </div>
+
+            <div class="gallery gallery--practice">
+                <figure class="gallery-card gallery-card--wide" data-category="layout">
+                    <img src="assets/images/gitlab/01-css-flexbox-overview.png" alt="Загальний результат виконання завдання CSS Flexbox" />
+                    <figcaption><strong>CSS Flexbox — загальний вигляд сторінки</strong><span>Показано готовий макет після роботи з flex-контейнерами: header, hero-блок, секцію Client stories та Features. Завдання демонструє вирівнювання елементів, порядок блоків і гнучку побудову сторінки.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card" data-category="layout">
+                    <img src="assets/images/gitlab/02-css-flexbox-hero.png" alt="Hero-блок CSS Flexbox" />
+                    <figcaption><strong>CSS Flexbox — hero та навігація</strong><span>Окремо показано верхню частину сторінки: логотип, меню, заголовок, кнопку та зображення. У цьому фрагменті видно результат налаштування вирівнювання та розміщення елементів у flex-макеті.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card gallery-card--wide" data-category="layout">
+                    <img src="assets/images/gitlab/03-css-grid-layout.png" alt="Результат виконання завдання CSS Grid" />
+                    <figcaption><strong>CSS Grid — структура сторінки</strong><span>Скріншот показує сторінку з header, main, aside і footer. У завданні було налаштовано grid-структуру, grid-template-areas, розміщення основного контенту, sidebar, форми та секцій із картками.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card" data-category="responsive">
+                    <img src="assets/images/gitlab/04-responsive-desktop.png" alt="Desktop-версія Responsive Design Intro" />
+                    <figcaption><strong>Responsive Design — desktop</strong><span>На скріншоті видно desktop-версію сторінки: картки розміщені в один ряд, а контент поділений на основну частину та sidebar. Це демонструє роботу адаптивної структури для широкого екрана.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card" data-category="responsive">
+                    <img src="assets/images/gitlab/05-responsive-mobile.png" alt="Mobile-версія Responsive Design Intro" />
+                    <figcaption><strong>Responsive Design — mobile</strong><span>Показано мобільну версію цього самого завдання. Елементи перебудовуються вертикально, меню та картки займають доступну ширину, а сторінка залишається зручною для перегляду на смартфоні.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card gallery-card--wide" data-category="responsive">
+                    <img src="assets/images/gitlab/06-media-queries-responsive-images.png" alt="Media Queries and Advanced Responsive Design" />
+                    <figcaption><strong>Media Queries and Advanced Responsive Design</strong><span>Скріншот демонструє результат роботи з breakpoint-ами, responsive layout та адаптивними зображеннями. На сторінці видно використання різних варіантів відображення для desktop і mobile.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card gallery-card--wide" data-category="javascript">
+                    <img src="assets/images/gitlab/07-dom-and-functions.png" alt="DOM element coordinates and dimensions та functions-main" />
+                    <figcaption><strong>DOM + JavaScript Functions</strong><span>У верхній частині показано DOM-завдання: перевірку видимості елементів, прокрутку, toast-повідомлення та cover-елемент. У нижній частині показано завдання functions-main із результатами виконання функцій у Console.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card" data-category="javascript">
+                    <img src="assets/images/gitlab/08-date-methods.png" alt="Результат виконання javascript-date-and-methods-main" />
+                    <figcaption><strong>JavaScript Date and Methods</strong><span>Скріншот показує запуск сторінки та результати в Console для функцій роботи з датами: перевірка валідності, порівняння дат, форматування та обчислення відстані до поточного часу.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card gallery-card--wide" data-category="oop">
+                    <img src="assets/images/gitlab/09-object-type-and-oop.png" alt="Object Type та JavaScript Objects and OOP" />
+                    <figcaption><strong>Object Type + JavaScript Objects and OOP</strong><span>У верхній частині показано результати роботи з об’єктами у браузері та Console. У нижній частині показано запуск тестів для завдання з прототипами, об’єктами, класами Person/Student і наслідуванням.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card gallery-card--wide" data-category="modules">
+                    <img src="assets/images/gitlab/10-classes-and-modules.png" alt="JS Classes and Modules" />
+                    <figcaption><strong>JS Classes and Modules</strong><span>Скріншот демонструє перевірку завдань із Page Object, а також роботу модуля JS Classes and Modules: import/export, функцію привітання, форматування цін, класи User і Task, getter/setter та методи роботи із задачами.</span></figcaption>
+                </figure>
+
+                <figure class="gallery-card gallery-card--wide" data-category="testing">
+                    <img src="assets/images/gitlab/11-async-programming.png" alt="Asynchronous Programming in JavaScript" />
+                    <figcaption><strong>Asynchronous Programming in JavaScript</strong><span>Показано запуск тестів для теми асинхронного програмування. Завдання охоплювало Promise.resolve, Promise.reject, fullPromise, chaining, Promise.all і реалізацію аналогічної логіки через async/await.</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section" id="tools" aria-labelledby="tools-title">
+            <div class="section-heading">
+                <p class="eyebrow">07 · Стек</p>
+                <h2 id="tools-title">Технології та інструменти</h2>
+            </div>
+            <div class="tools-grid">
+                <article><span>HTML5</span><p>структура сторінок, семантичні блоки, підключення стилів і скриптів;</p></article>
+                <article><span>CSS3</span><p>Flexbox, Grid, custom properties, media queries, responsive layout;</p></article>
+                <article><span>JavaScript</span><p>функції, об’єкти, класи, DOM, Date, promises, async/await;</p></article>
+                <article><span>GitLab</span><p>робота з навчальними репозиторіями та матеріалами завдань;</p></article>
+                <article><span>VS Code</span><p>локальна розробка, редагування файлів, запуск через Live Server;</p></article>
+                <article><span>DevTools</span><p>перевірка адаптивності, DOM, стилів, розмірів і поведінки сторінки;</p></article>
+                <article><span>Node.js / npm</span><p>встановлення залежностей і запуск локальних тестів;</p></article>
+                <article><span>Unit Testing</span><p>перевірка функцій, CSS-вимог, модулів і очікуваної поведінки коду.</p></article>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="production" aria-labelledby="production-title">
+            <div class="section-heading section-heading--inverse">
+                <p class="eyebrow">08 · Виробнича та наукова робота</p>
+                <h2 id="production-title">Участь у виробничій та науковій роботі</h2>
+            </div>
+
+            <div class="research-grid">
+                <article class="research-card research-card--large">
+                    <span class="tag">Навчально-практична робота</span>
+                    <h3>Участь у роботі підрозділу</h3>
+                    <p>Під час виробничої практики я працював у навчально-практичному форматі в межах програм EPAM, виконуючи завдання, які моделювали типові етапи роботи front-end розробника. Основна увага була приділена аналізу технічних вимог, роботі з GitLab-репозиторіями, внесенню змін у HTML, CSS і JavaScript-код, локальному запуску проєктів та перевірці результатів. У межах цієї роботи я послідовно опрацьовував інструкції до завдань, аналізував очікуваний результат, реалізовував необхідні зміни та перевіряв їх за допомогою браузера, DevTools і автоматизованих тестів. Такий підхід дозволив наблизити виконання навчальних завдань до реального процесу розробки: від отримання репозиторію та вивчення вимог до тестування, виправлення помилок і підготовки результату до демонстрації.</p>
+                    <ul class="check-list">
+                        <li>робота з навчальними GitLab-репозиторіями;</li>
+                        <li>аналіз технічних вимог до практичних завдань;</li>
+                        <li>локальний запуск проєктів і перевірка результату у браузері;</li>
+                        <li>запуск тестів та виправлення помилок за результатами перевірки;</li>
+                        <li>підготовка матеріалів для звітності та публічного захисту.</li>
+                    </ul>
+                </article>
+
+                <article class="research-card">
+                    <span class="tag">Зв’язок із кваліфікаційною роботою</span>
+                    <h3>Практичне значення для дипломного проєкту</h3>
+                    <p>Отримані під час практики навички корисні для подальшої роботи над кваліфікаційною роботою на тему Android-додатка кур’єра служби доставки. Насамперед це стосується розуміння побудови інтерфейсів, структурування логіки, перевірки коректності коду та підготовки програмного продукту до демонстрації.</p>
+                </article>
+
+                <article class="research-card">
+                    <span class="tag">Основні результати</span>
+                    <h3>Що можна використати надалі</h3>
+                    <p>Результати практики можна використати як основу для якіснішого оформлення інтерфейсів, уважнішої роботи з вимогами, перевірки функціональності та пояснення практичної частини під час захисту кваліфікаційної роботи.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--light" id="summary-table" aria-labelledby="summary-table-title">
+            <div class="section-heading">
+                <p class="eyebrow">09 · Таблиця</p>
+                <h2 id="summary-table-title">Узагальнена таблиця результатів практики</h2>
+            </div>
+
+            <div class="table-wrapper" role="region" aria-label="Таблиця результатів практики" tabindex="0">
+                <table class="practice-table">
+                    <thead>
+                        <tr>
+                            <th>Напрям / модуль</th>
+                            <th>Що виконувалося</th>
+                            <th>Інструменти</th>
+                            <th>Практичний результат</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CSS Flexbox</td>
+                            <td>Вирівнювання блоків, робота з контейнерами, порядком і перенесенням елементів.</td>
+                            <td>HTML, CSS, браузер</td>
+                            <td>Закріплено побудову гнучких секцій сторінки.</td>
+                        </tr>
+                        <tr>
+                            <td>CSS Grid</td>
+                            <td>Побудова сітки сторінки, використання колонок і grid-template-areas.</td>
+                            <td>CSS Grid, DevTools</td>
+                            <td>Сформовано розуміння структурної верстки.</td>
+                        </tr>
+                        <tr>
+                            <td>Responsive Design</td>
+                            <td>Адаптація сторінок під різні екрани та робота з media queries.</td>
+                            <td>CSS, media queries, DevTools</td>
+                            <td>Сторінки стали придатними для перегляду на ноутбуках і мобільних пристроях.</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript Functions / Date / DOM</td>
+                            <td>Написання функцій, обробка даних, робота з датами, координатами та DOM-елементами.</td>
+                            <td>JavaScript, браузер, npm</td>
+                            <td>Закріплено базову логіку JavaScript і взаємодію зі сторінкою.</td>
+                        </tr>
+                        <tr>
+                            <td>OOP, Prototypes, Classes, Modules</td>
+                            <td>Створення об’єктів, класів, методів, модулів, імпорту та експорту коду.</td>
+                            <td>JavaScript, ES Modules</td>
+                            <td>Код став більш структурованим і зрозумілим для підтримки.</td>
+                        </tr>
+                        <tr>
+                            <td>Unit Testing / Automated Testing</td>
+                            <td>Запуск тестів, аналіз результатів перевірки, виправлення помилок у рішеннях.</td>
+                            <td>Node.js, npm, unit tests</td>
+                            <td>Поглиблено попередній досвід роботи з автотестами та перевіркою якості коду.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section" id="scheme" aria-labelledby="scheme-title">
+            <div class="section-heading">
+                <p class="eyebrow">10 · Схема</p>
+                <h2 id="scheme-title">Схема виконання практичного завдання</h2>
+            </div>
+
+            <div class="process-scheme" aria-label="Схема виконання практичного завдання">
+                <article>
+                    <span>01</span>
+                    <h3>Отримання завдання</h3>
+                    <p>GitLab-репозиторій, README, умови та список файлів для зміни.</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>Аналіз вимог</h3>
+                    <p>Визначення, що саме потрібно реалізувати у HTML, CSS або JavaScript.</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>Зміна коду</h3>
+                    <p>Редагування стилів, функцій, класів, модулів або DOM-логіки.</p>
+                </article>
+                <article>
+                    <span>04</span>
+                    <h3>Локальна перевірка</h3>
+                    <p>Перегляд у браузері, перевірка через DevTools і запуск npm-команд.</p>
+                </article>
+                <article>
+                    <span>05</span>
+                    <h3>Тести й виправлення</h3>
+                    <p>Запуск тестів, аналіз помилок, доопрацювання рішення.</p>
+                </article>
+                <article>
+                    <span>06</span>
+                    <h3>Готовий результат</h3>
+                    <p>Завдання відповідає вимогам і може бути використане як приклад у звіті.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--light" id="author" aria-labelledby="author-title">
+            <div class="section-heading">
+                <p class="eyebrow">11 · Різне</p>
+                <h2 id="author-title">Про автора та презентаційні матеріали</h2>
+            </div>
+
+            <div class="author-layout">
+                <article class="author-card author-card--main">
+                    <span class="tag">Про автора</span>
+                    <h3>Бащук Ростислав Юрійович</h3>
+<p>Студент, який проходив виробничу практику на базі EPAM за напрямами front-end розробки та автоматизованого тестування JavaScript. Під час практики працював із навчальними репозиторіями, практичними завданнями, локальним запуском проєктів і тестовою перевіркою результатів.</p>
+                    <div class="author-meta">
+                        <span>Група: <strong>КН-41</strong></span>
+                        <span>Навчальний заклад: <strong>Карпатський національний університет імені Василя Стефаника Факультет математики та інформатики</strong></span>
+                        <span>Рік захисту: <strong>2026</strong></span>
+                    </div>
+                </article>
+
+                <article class="author-card">
+                    <span class="tag">Фотоархів</span>
+                    <h3>Скріншоти виконаних завдань</h3>
+                    <p>Фотоархів сайту містить підготовлені скріншоти з GitLab-завдань: результати верстки, адаптивного дизайну, роботи з DOM, JavaScript-функціями, об’єктами, класами, модулями та тестами.</p>
+                </article>
+
+                <article class="author-card">
+                    <span class="tag">Анімація</span>
+                    <h3>Інтерактивність сторінки</h3>
+                    <p>У сайті використано плавну навігацію, hover-ефекти карток, адаптивне меню та модальне відкриття скріншотів. Анімація не перевантажує сторінку, а допомагає презентувати матеріал охайніше.</p>
+                </article>
+
+                <article class="author-card">
+                    <span class="tag">Таблиці та схеми</span>
+                    <h3>Структурування матеріалу</h3>
+                    <p>Для захисту додано узагальнену таблицю результатів практики та схему виконання практичного завдання. Вони допомагають швидко пояснити логіку роботи під час демонстрації.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--light" id="results" aria-labelledby="results-title">
+            <div class="section-heading">
+                <p class="eyebrow">12 · Підсумок</p>
+                <h2 id="results-title">Результати практики</h2>
+            </div>
+            <div class="results-grid">
+                <article>
+                    <h3>Набуті навички</h3>
+                    <p>Я навчився будувати адаптивні вебсторінки, використовувати Flexbox і Grid, писати JavaScript-функції, працювати з об’єктами, класами, DOM і асинхронністю.</p>
+                </article>
+                <article>
+                    <h3>Найкраще вдалося</h3>
+                    <p>Найбільш практичними для мене стали теми CSS-розмітки та JavaScript-функцій, тому що результат одразу видно у браузері або в тестах.</p>
+                </article>
+                <article>
+                    <h3>Закріплення автотестів</h3>
+                    <p>Оскільки я вже раніше пробував проходити автотести, корисним було повторно застосувати цей підхід у нових завданнях: уважно читати умову, запускати перевірку локально і виправляти код до стабільного результату.</p>
+                </article>
+                <article>
+                    <h3>Професійний розвиток</h3>
+                    <p>Практика допомогла краще зрозуміти вимоги до початківця у front-end: уважне читання умов, акуратний код, робота з GitLab, локальна перевірка, виправлення помилок за результатами тестів і відповідальність за фінальний результат.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section final" id="conclusion" aria-labelledby="conclusion-title">
+            <div class="final__content">
+                <p class="eyebrow">13 · Фінальний висновок</p>
+                <h2 id="conclusion-title">Висновок</h2>
+
+                <p class="final__text">
+                    Виробнича практика на базі EPAM стала для мене важливим етапом закріплення практичних навичок front-end розробки та роботи з JavaScript. Під час виконання завдань я поглибив розуміння HTML, CSS Flexbox, CSS Grid, адаптивної верстки, media queries, DOM, функцій, об’єктів, класів, модулів і асинхронного програмування.
+                </p>
+
+                <p class="final__text">
+                    Окрему увагу під час практики було приділено локальній перевірці рішень і роботі з тестами. Оскільки з автоматизованими тестами я вже стикався раніше, цей етап не був для мене повністю новим, але допоміг краще систематизувати знання, уважніше читати технічні вимоги та перевіряти, чи відповідає написаний код очікуваній поведінці.
+                </p>
+
+                <p class="final__text">
+                    У результаті практики я отримав корисний досвід роботи з навчальними GitLab-репозиторіями, локальним запуском проєктів, аналізом помилок, тестуванням і підготовкою результатів до демонстрації. Набуті навички є важливими для подальшого професійного розвитку, виконання кваліфікаційної роботи та створення якісних вебінтерфейсів.
+                </p>
+
+                <a class="button button--primary" href="#top">Повернутися на початок</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <strong>Бащук Ростислав Юрійович</strong>
+<p>Матеріали підготовлено для захисту виробничої практики</p>
+        </div>
+        <div>
+            <p>Група: <strong>КН-41</strong></p>
+<p>Навчальний заклад: <strong>Карпатський національний університет імені Василя Стефаника</strong></p>
+<p>Рік: <strong>2026</strong></p>
+        </div>
+    </footer>
+
+    <div class="image-modal" aria-hidden="true" role="dialog" aria-label="Перегляд зображення">
+        <button class="image-modal__close" type="button" aria-label="Закрити зображення">×</button>
+        <img src="" alt="" />
+        <p></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
